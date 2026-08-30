@@ -1,0 +1,6 @@
+{
+  "name": "Fafa Pay",
+  "description": "Global money transfer platform with real-time FX rates, low fees, biometric security, multi-currency wallets, and 24/7 AI support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
